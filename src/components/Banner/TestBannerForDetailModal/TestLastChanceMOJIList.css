@@ -1,0 +1,39 @@
+.LastChanceBannerList {
+    width: 91%;
+    height: 100px;
+    padding: 20px;
+    gap: 10px;
+    display: block;
+}
+
+.LastChanceBannerList .BannerTitleContainer {
+    justify-content: flex-start;
+    align-items: center;
+    display: flex;
+    margin-bottom: 20px;
+}
+
+.LastChanceBannerList .BannerTitle {
+    margin-top: 20px;
+    color: #006096;
+    font-size: 21px;
+    font-family: Inter;
+    font-weight: 700;
+    word-wrap: break-word;
+}
+
+.LastChanceBannerList .StopwatchMOJI {
+    position: relative;
+    width: 46px;
+    height: 46px;
+    top: 5px;
+}
+
+.LastChanceBannerList .BannerHorizontalContainer {
+    height: 250px;
+    justify-content: flex-start;
+    align-items: flex-start;
+    gap: 20px;
+    display: flex;
+    overflow: scroll;
+}

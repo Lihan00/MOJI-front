@@ -1,0 +1,288 @@
+/* MyProfileBasic */
+.myproHeader {
+  height: 6vh;
+  width: 100vw;
+  background-color: #3297f2;
+}
+
+.myproBody {
+  height: 80vh;
+  overflow-y: scroll;
+}
+
+.myproBody > .item {
+  scroll-snap-align: start;
+}
+
+.myproHeaderTitle {
+  color: white;
+  font-size: 3vh;
+  padding-top: 1vh;
+  float: left;
+  margin-left: 2vw;
+}
+
+.myproHeaderEdit,
+.myproHeaderCalcul,
+.myproHeaderSearch {
+  float: right;
+  color: white;
+  font-size: 2vh;
+  padding-top: 1.5vh;
+  margin-right: 2vw;
+}
+
+.myproBodyTop {
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  text-align: center;
+  margin-top: 2vh;
+}
+
+.myproBodyDetail,
+.myproBodyLogoutForm {
+  flex: 1;
+}
+
+.myproBodyImgForm {
+  display: flex;
+  justify-content: center;
+}
+.myproBodyImg {
+  width: 150px;
+  height: 150px;
+  margin-left: 2vw;
+  border-radius: 12px;
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.19), 0 6px 6px rgba(0, 0, 0, 0.23);
+  margin-bottom: 10px;
+}
+
+.myproBodyName {
+  font-size: 22px;
+  margin-left: 2vw;
+  font-weight: bold;
+  color: black;
+}
+
+.myproBodyEmail {
+  font-size: 12px;
+  color: #6c6c6c;
+  margin-left: 2vw;
+  margin-top: 1vh;
+}
+
+.myprobodyGrade {
+  font-size: 18px;
+  margin-left: 2vw;
+  margin-top: 1vh;
+  font-weight: bold;
+}
+
+.myproBodyLogout {
+  color: #3297f2;
+  font-size: 14px;
+  width: auto;
+  float: right;
+  padding: 0.5vh 2vw;
+  margin-right: 5vw;
+  margin-top: 5vw;
+  font-weight: bold;
+}
+
+.myproBodyAnonyForm {
+  display: flex;
+  margin-top: 1vh;
+  justify-content: center;
+}
+
+.myproBodyAnony {
+  font-size: 18px;
+  margin-left: 40px;
+}
+
+.myproBodyIntroTitle,
+.myproBodyMojiTitle,
+.myproBodyMenuTitle {
+  font-size: 23px;
+  font-weight: bold;
+  margin-left: 2vw;
+  margin-top: 1vh;
+  justify-content: center;
+  display: flex;
+}
+
+.myproBodyIntro {
+  width: 80vw;
+  margin-left: 2vw;
+  font-size: 18px;
+  font-weight: bold;
+  margin-top: 1vh;
+}
+
+.myproBodyMojiForm {
+  height: 90px;
+  width: 96vw;
+  margin-left: 2vw;
+  display: flex;
+  justify-content: center;
+  margin-top: 1vh;
+  margin-bottom: 2vh;
+  gap: 10px;
+}
+
+.myproBodyMojiOpen {
+  flex: 1;
+  text-align: center;
+  border: 1px solid #1979d2;
+  border-radius: 20px;
+  height: 80%;
+}
+
+.myproBodyMojiJoin {
+  flex: 1;
+  text-align: center;
+  border: 1px solid #1979d2;
+  border-radius: 20px;
+  height: 80%;
+  transition: 0.2s;
+}
+
+.myproBodyMoji {
+  color: #3297f2;
+  font-size: 18px;
+  font-weight: bold;
+  margin-top: 10px;
+}
+
+.myproBodyMenuForm {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+}
+.myproBodyMenu {
+  color: #3297f2;
+  font-size: 20px;
+  margin-left: 2vw;
+  font-weight: bold;
+  margin-top: 2vh;
+  display: flex;
+  justify-content: center;
+  background-color: white;
+  border: 1px solid #3297f2;
+  border-radius: 10px;
+  width: 50%;
+  transition: 0.2s;
+}
+
+.myproBodyMenu:hover {
+  background-color: #3297f2;
+  color: white;
+}
+
+.toggleSwitch {
+  margin-top: 0.3vh;
+  margin-left: 1vw;
+  width: 50px;
+  height: 20px;
+  display: block;
+  position: relative;
+  border-radius: 30px;
+  background-color: #fff;
+  box-shadow: 0 0 16px 3px rgba(0 0 0 / 15%);
+  cursor: pointer;
+}
+
+/* 토글 버튼 */
+.toggleSwitch .toggleButton {
+  /* 버튼은 토글보다 작아야함  */
+  width: 20px;
+  height: 20px;
+  position: absolute;
+  top: 50%;
+  left: 4px;
+  transform: translateY(-50%);
+  border-radius: 50%;
+  background: #000000;
+}
+
+#toggle:checked ~ .toggleSwitch {
+  background: #000000;
+}
+
+#toggle:checked ~ .toggleSwitch .toggleButton {
+  left: calc(100% - 23px);
+  background: #fff;
+}
+
+.toggleSwitch,
+.toggleButton {
+  transition: all 0.2s ease-in;
+}
+
+/* MyProfileEidt */
+.myproBodyNameEdit,
+.myprobodyGradeEdit {
+  font-size: 18px;
+  margin-left: 2vw;
+  text-align: center;
+}
+
+.myproBodyEditImgTitle,
+.myproBodyEditNameTitle {
+  margin-top: 1vh;
+  font-size: 18px;
+  font-weight: bold;
+  margin-left: 5vw;
+  margin-right: 5vw;
+  justify-content: space-between;
+  display: flex;
+  align-items: center;
+}
+
+.myproBodyIntroEditForm {
+  display: flex;
+  justify-content: center;
+}
+
+.myproBodyIntroEdit {
+  font-size: 18px;
+  margin-left: 2vw;
+  text-align: center;
+  border: #3297f2 1px solid;
+  border-radius: 10px;
+}
+
+input {
+  border-radius: 10px;
+  border: #3297f2 1px solid;
+}
+
+.myproBodyIntroTitle {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-right: 5vw;
+  margin-left: 5vw;
+  font-size: 18px;
+}
+
+#bio {
+  justify-content: center;
+}
+
+#editBio {
+}
+
+.myproBodyImgBox {
+  position: relative;
+}
+.camera {
+  width: 50px;
+  height: 50px;
+  position: absolute;
+  top: 90%;
+  left: 100%;
+  transform: translate(-50%, -50%);
+}

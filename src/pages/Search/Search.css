@@ -1,0 +1,130 @@
+.search h4 {
+    padding-left: 20px;
+    text-align: left;
+    font-size: 21px;
+    color: #006096;
+    margin: 20px 0 10px 0px;
+}
+.searchHeader {
+    position: relative;
+    margin-top: 1vh;
+    display: flex;
+    justify-content: center;
+}
+.searchSelect {
+    color: #469AE7;
+    font-size: 15px;
+    border: 0px solid white;
+    height: 2vh;
+    margin: 1vh 5vw;
+}
+
+.searchInput {
+    width: 90vw;
+    border-radius: 14px;
+    font-size: 15px;
+    background-color: #F9F9F9;
+    border: 0px solid white;
+    color: #469AE7;
+    height: 40px;
+    padding: 0 16px;
+    margin: 0 auto;
+}
+
+.searchBtn {
+    position: absolute;
+    margin: auto;
+    top: 1.2vh;
+    right: 7vw;
+    width: 20px;
+    height: 20px;
+}
+
+.searchFilterBack {
+    background-color: rgba(0, 0, 0, 0.5);
+    margin: 0;
+    width: 100vw;
+    height: 100vh;
+    position: absolute;
+    top: 0;
+}
+
+.searchFilterBody {
+    background-color: lightskyblue;
+    border-radius: 30px;
+    margin: 0 auto;
+    margin-top: 20vh;
+    width: 400px;
+    height: 550px;
+    text-align: center;
+}
+
+.createInput {
+    width: 260px;
+    padding: 10px 0px 10px 0px;
+    border-radius: 20px;
+    background: #fff;
+    box-shadow: 0px 2px 10px 0.5px rgba(0, 0, 0, 0.15);
+    text-align: center;
+    margin: 0 auto;
+}
+
+.searchFilterminmember {
+    text-align: center;
+    margin: 30px 0 20px 0;
+    color: white;
+    font-size: 18px;
+    font-weight: 1000;
+}
+
+.searchFilterBodyInput {
+    margin: 0 auto;
+    border-radius: 30px;
+    padding: 10px 100px;
+    text-align: center;
+    box-shadow: 0px 2px 10px 0.5px rgba(0, 0, 0, 0.15);
+    margin-bottom: 20px;
+}
+
+.searchFilterButtonGroup {
+    display: flex;
+    justify-content: center;
+}
+
+.searchFilterButton {
+    color: black;
+    margin: 5px 1vw;
+    font-size: 21px;
+    background-color: white;
+    border-radius: 30px;
+    padding: 8px 20px;
+}
+
+.searchFilterMenu {
+    display: flex;
+}
+
+.searchFilter {
+    position: fixed;
+    margin-top: 1vh;
+    right: 3vw;
+    color: #469AE7;
+}
+
+.filtermojiType {
+    width: 23%;
+    min-width: 70px;
+    max-width: 120px;
+    height: 130px;
+    padding: 10px;
+    background: white;
+    box-shadow: 0px 2px 10px 0.5px rgba(0, 0, 0, 0.15);
+    border-radius: 20px;
+    overflow: hidden;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: center;
+    gap: 10px;
+    display: inline-flex;
+    opacity: 50%;
+}

@@ -1,0 +1,9 @@
+.LastChanceBanner .DeadLine {
+    text-align: center;
+    color: #2D2D2D;
+    font-size: 14px;
+    font-family: Inter;
+    font-weight: 700;
+    line-height: 18px;
+    word-wrap: break-word;
+}

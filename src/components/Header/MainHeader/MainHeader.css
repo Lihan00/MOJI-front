@@ -1,0 +1,72 @@
+.mainHeader {
+    width: 100%;
+    height: 100%;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    background: #3297F2;
+    border-bottom-left-radius: 20px;
+    border-bottom-right-radius: 20px;
+    overflow: hidden;
+    justify-content: flex-start;
+    align-items: flex-start;
+    gap: 10px;
+    display: inline-flex;
+}
+
+.logoContainer {
+    width: 149px;
+    height: 51px;
+    padding-top: 12px;
+    padding-bottom: 12px;
+    padding-left: 20px;
+    border-radius: 90px;
+    overflow: hidden;
+    justify-content: flex-start;
+    align-items: center;
+    gap: 5px;
+    display: flex;
+}
+
+.logo {
+    text-align: center;
+    color: white;
+    font-size: 23px;
+    font-family: Inter, sans-serif;
+    font-weight: 700;
+    line-height: 20px;
+    letter-spacing: 1px;
+    word-wrap: break-word;
+}
+
+.headerRight {
+    flex: 1 1 0;
+    align-self: stretch;
+    padding-left: 20px;
+    padding-right: 20px;
+    padding-top: 6px;
+    padding-bottom: 6px;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 10px;
+    display: flex;
+}
+
+.searchIconContainer {
+    width: 30px;
+    height: 30px;
+    position: relative;
+}
+
+.searchIcon {
+    width: 30px;
+}
+
+.maincreate {
+    font-size: 40px;
+    color: white;
+    margin-right: 10px;
+}
+
+.maincreate:hover, .logo:hover {
+    cursor: pointer;
+}

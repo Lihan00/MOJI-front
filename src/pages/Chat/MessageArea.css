@@ -1,0 +1,67 @@
+.message {
+  margin: 40px 0 0;
+  display: flex;
+  align-items: center;
+  margin-left: 10px;
+}
+
+.mymessage {
+  justify-content: end;
+  margin-left: 0px;
+  margin-right: 10px;
+  color:white;
+}
+
+.profile {
+  width: 40px;
+  height: 40px;
+  background-size: cover;
+  border-radius: 100px;
+  background-image: url("https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyMTAzMTdfMjkz%2FMDAxNjE1OTYzNzI2NDky.XUWpwn2N95uNtfByBDDR8aUc-Gfe85tOcAGr7VXPE8cg.3LoflewF21YfLQgE5yH2RqDnXH7foDjJkOts67T-I3sg.JPEG.chku99%2FB4452487-E908-46A0-AA7C-4ADFDCCA4761.jpeg&type=a340");
+}
+
+.message-username {
+  font-weight: bold;
+}
+
+.message-content {
+  width: fit-content;
+  padding: 4px 20px;
+  border-radius: 100px;
+  background: var(--White, #FFF);
+  box-shadow: 2px 2px 4px 0px rgba(193, 193, 193, 0.25);
+}
+
+.mychat {
+  background: var(--primary-1, #469AE7);
+}
+
+.oldMessage {
+  cursor: pointer;
+  display: flex;
+  justify-content: center;
+  padding: 20px;
+}
+
+.oldMessageBtn {
+  padding: 4px 20px;
+  border-radius: 100px;
+  width: fit-content;
+  color: white;
+  background-color: #469AE7;
+}
+
+.enter-message-content {
+  width: fit-content;
+  padding: 4px 20px;
+  border-radius: 100px;
+  background: var(--White, #FFF);
+  box-shadow: 2px 2px 4px 0px rgba(193, 193, 193, 0.25);
+  margin: 0 auto;
+}
+
+.notice-message {
+  padding: 4px;
+  background-color: #4c4d5b;
+  color: #ffffff;
+}

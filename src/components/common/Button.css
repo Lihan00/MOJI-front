@@ -1,0 +1,16 @@
+.button{
+    display: flex;
+    width: 123px;
+    height: 31px;
+    background: var(--primary-0, #3297F2);
+    justify-content: center;
+    align-items: center;
+    border-radius: 20px;
+    
+    color: #FFF;
+    font-family: Inter;
+    font-size: 14px;
+    font-style: normal;
+    font-weight: 700;
+
+}

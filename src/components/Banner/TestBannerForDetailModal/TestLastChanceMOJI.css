@@ -1,0 +1,172 @@
+.LastChanceBanner {
+    width: 300px;
+    max-width: 300px;
+    min-width: 300px;
+    height: 150px;
+    padding: 30px;
+    border-radius: 30px;
+    overflow: hidden;
+    border: 2px #3297F2 solid;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: flex-start;
+    display: inline-flex;
+}
+
+.LastChanceBanner .Header {
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 10px;
+    display: flex;
+}
+
+.LastChanceBanner .Title {
+    font-family: Inter;
+    width: 275px;
+    height: 18px;
+    color: #2D2D2D;
+    font-size: 24px;
+    font-weight: 700;
+    line-height: 18px;
+    word-wrap: break-word;
+}
+
+.LastChanceBanner .LocationContainer {
+    justify-content: flex-start;
+    align-items: center;
+    gap: 4px;
+    display: inline-flex;
+}
+
+.LastChanceBanner .LocationIcon {
+    width: 14px;
+    height: 14px;
+    position: relative;
+}
+
+.LastChanceBanner .Place {
+    font-family: Inter;
+    text-align: center;
+    color: #525252;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 18px;
+    word-wrap: break-word;
+}
+
+.LastChanceBanner .LocationString {
+    width: 10.50px;
+    height: 14px;
+    left: 1.75px;
+    top: 0;
+    position: absolute;
+    background: #D21B1B;
+}
+
+.LastChanceBanner .ContentContainer {
+    align-self: stretch;
+    justify-content: space-between;
+    align-items: center;
+    display: inline-flex;
+}
+
+.LastChanceBanner .Content {
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: flex-start;
+    gap: 10px;
+    display: inline-flex;
+}
+
+.LastChanceBanner .MasterUser {
+    color: #9D9D9D;
+    font-size: 11px;
+    font-family: Inter;
+    font-weight: 400;
+    line-height: 18px;
+    word-wrap: break-word;
+}
+
+.LastChanceBanner .DeadLineContainer {
+    justify-content: flex-start;
+    align-items: center;
+    display: inline-flex;
+}
+
+.LastChanceBanner .DeadLine {
+    text-align: center;
+    color: #2D2D2D;
+    font-size: 14px;
+    font-family: Inter;
+    font-weight: 700;
+    line-height: 18px;
+    word-wrap: break-word;
+}
+
+.LastChanceBanner .JoinButton {
+    width: 120px;
+    height: 35px;
+    padding-left: 10px;
+    padding-right: 10px;
+    background: #3297F2;
+    border-radius: 999px;
+    overflow: hidden;
+    justify-content: space-between;
+    align-items: center;
+    display: flex;
+}
+
+.LastChanceBanner .JoinButtonContent {
+    padding: 2px;
+    justify-content: center;
+    align-items: center;
+    gap: 5px;
+    display: flex;
+}
+
+.LastChanceBanner .PersonIcon {
+    width: 17px;
+    height: 17px;
+    position: relative;
+}
+
+.PersonIcon .BoundingBox {
+    width: 17px;
+    height: 17px;
+    left: 0;
+    top: 0;
+    position: absolute;
+    background: #D9D9D9;
+}
+
+.PersonIcon .Person {
+    width: 11.33px;
+    height: 11.33px;
+    left: 2.83px;
+    top: 2.83px;
+    position: absolute;
+    background: white;
+}
+
+.LastChanceBanner .MemberLimitLeft {
+    text-align: center;
+    color: white;
+    font-size: 14px;
+    font-weight: 500;
+    line-height: 18px;
+    word-wrap: break-word;
+}
+
+.LastChanceBanner .RightArrowIcon {
+    justify-content: center;
+    align-items: center;
+    gap: 5px;
+    display: flex;
+}
+
+.RightArrowIcon .ChevronRightIcon {
+    width: 14px;
+    height: 14px;
+    position: relative
+}

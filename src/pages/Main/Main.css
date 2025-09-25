@@ -1,0 +1,12 @@
+.main {
+    align-items: center;
+}
+
+.main h4 {
+    padding-left: 20px;
+    text-align: left;
+    font-size: 21px;
+    color: #006096;
+    margin: 20px 0 10px 0;
+}
+

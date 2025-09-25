@@ -1,0 +1,86 @@
+.chatRoom {
+  margin-bottom: 10px;
+  display: flex;
+  background-color: #f1f8ff;
+  border-radius: 30px;
+  justify-content: space-between;
+  padding: 4px 12px;
+}
+
+.chatRoom h1 {
+  color: var(--text-1, #2d2d2d);
+  font-family: Noto Sans;
+  font-size: 15px;
+  font-style: normal;
+  font-weight: 600;
+  line-height: 18px; /* 120% */
+  letter-spacing: -0.1px;
+}
+
+.chatRoom h2 {
+  color: #525252;
+  font-family: Noto Sans;
+  font-size: 13px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: 18px; /* 138.462% */
+  letter-spacing: -0.1px;
+}
+
+.foodIcon {
+  width: 60px;
+  height: 60px;
+}
+
+.chatStatus {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-evenly;
+  align-items: end;
+  min-width: 60px;
+}
+
+.notificationTime {
+  color: var(--text-1, #2d2d2d);
+  text-align: right;
+  font-family: Noto Sans;
+  font-size: 10px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: 18px; /* 180% */
+  letter-spacing: -0.1px;
+}
+
+.notificationCount {
+  color: var(--White, #fff);
+  align-items: center;
+  justify-content: center;
+  font-family: Noto Sans;
+  font-size: 10px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: 18px; /* 180% */
+  letter-spacing: -0.1px;
+  width: 20px;
+  height: 20px;
+  background-color: red;
+  border-radius: 8px;
+  display: flex;
+}
+
+.chatText {
+  width: calc(100% - 120px);
+}
+
+.chatText .content-container {
+  display: flex;
+  justify-content: space-between;
+}
+
+.chatText .content {
+  text-overflow: ellipsis;
+  overflow: hidden;
+  width: 90%;
+  height: 1.2em;
+  white-space: nowrap;
+}

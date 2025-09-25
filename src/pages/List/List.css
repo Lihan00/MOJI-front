@@ -1,0 +1,92 @@
+.listcontent {
+    text-indent: 5%;
+    margin-top: 1vh;
+}
+
+.listheader{
+    flex : 1;
+    margin: auto;
+    font-size: 1.5vh;
+    text-align: right;
+    margin-right: 2vw;
+}
+
+.list {
+    margin: 0 5vw;
+}
+
+.list .listheader {
+    margin: 4vh 0 2vh 0;
+    color: #006096;
+    background-color: white;
+    height:auto;
+    font-weight: 800;
+}
+
+.list .listboard {
+    height: auto;
+    border-radius: 30px;
+    background-color: #FFF5DF;
+}
+
+.listjoined {
+    margin: 0;
+    width: 90vw;
+}
+
+.listjoined .listboard {
+    height: auto;
+    border-radius: 30px;
+    background-color: #FFF5DF;
+}
+
+.listboard {
+    padding-top: 0.5vh;
+    padding-bottom: 0.5vh;
+    margin-top: 1vh;
+}
+
+.listtitle {
+    text-align: left;
+    font-size: 30px;
+}
+
+.listcontentbot {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.listattend {
+    display: flex;
+    justify-content: center;
+}
+
+.listattendbtn {
+    width: auto;
+    padding: 5px 10px;
+    margin-bottom: 1vh;
+    border-radius: 30px;
+    background-color: #64B5FF;
+    color: white;
+    font-size: 18px;
+}
+
+.listattendbtn:hover {
+    cursor: pointer;
+}
+
+.mojilist {
+    max-height: 65vh;
+    overflow-y: scroll;
+    -ms-overflow-style: none;
+}
+
+ .mojilist::-webkit-scrollbar{
+   display:none;
+ }
+
+.listLoadText {
+    padding: 6px 0;
+    text-align: center;
+}

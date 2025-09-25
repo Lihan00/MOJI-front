@@ -1,0 +1,19 @@
+.Header {
+  width: 100%;
+  display: flex;
+  background-color: #3297f2;
+  align-items: center;
+  justify-content: space-between;
+  padding-left: 20px;
+  padding-right: 20px;
+  border-radius: 0 0 20px 20px;
+}
+
+.Header h4 {
+  font-size: 23px;
+  color: white;
+}
+.Header .search img {
+  width: 25px;
+  height: 25px;
+}

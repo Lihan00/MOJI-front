@@ -1,0 +1,65 @@
+.mojiCard{
+    width: 335px;
+    height: 200px;
+    border-radius: 30px;
+    border: 2px solid var(--primary-1, #469AE7);
+    padding-left: 30px;
+    padding-top: 32px;
+}
+
+.mojiCard .mojiCardTitle{
+    color: var(--text-1, #2D2D2D);
+    font-size: 30px;
+    font-style: normal;
+    font-weight: 600;
+}
+
+.mojiCard .mojiCardLocation{
+    margin-top: 16px;
+    color: var(--text-2, #525252);
+    font-family: Inter;
+    font-size: 18px;
+    font-style: normal;
+    font-weight: 400;
+}
+
+.mojiCard .mojiCardLocation img{
+    padding-right: 4px;
+    width: 14px;
+    height: 14px;
+}
+
+.mojiCard .mojiCardOwner{
+    margin-top: 30px;
+    color: var(--text-3, #9D9D9D);
+    font-family: Inter;
+    font-size: 12px;
+    font-style: normal;
+    font-weight: 400;
+}
+
+.mojiCard .mojiCardDeadline{
+    color: var(--text-1, #2D2D2D);
+    text-align: center;
+    font-family: Inter;
+    font-size: 14px;
+    font-style: normal;
+    font-weight: 700;
+}
+
+.mojiCard .mojiCardCount{
+    color: var(--text-2, #525252);
+    font-family: Inter;
+    font-size: 14px;
+    font-style: normal;
+    font-weight: 400;
+}
+.mojiCard section{
+    display: flex;
+}
+.mojiCard .statusSection{}
+
+.mojiCard .buttonSection{
+    margin-left: 75px;
+    align-self: flex-end;
+}
